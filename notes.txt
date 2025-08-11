@@ -1,0 +1,16 @@
+
+OOP = Object Oriented Programming 
+MVC = OOP
+
+=========OOP=========
+
+Car (Object) => Color, Model, Engine, Wheel, Body (Blue Print=>Class)
+
+$gSDH
+
+function ash ()
+{
+
+}
+
+Calculator (Object) => sum, sub, multiplication, division (Blue Print=>Class)
